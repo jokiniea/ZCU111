@@ -1,0 +1,54 @@
+# =========================
+# Vivado generated folders
+# =========================
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.xpr.cache/
+*.xpr.hw/
+*.xpr.ip_user_files/
+*.xpr.runs/
+*.xpr.sim/
+
+# =========================
+# Build / output files
+# =========================
+*.log
+*.jou
+*.str
+*.tmp
+*.dcp
+*.bit
+*.ltx
+*.rpt
+*.pb
+
+# =========================
+# Vivado project junk
+# =========================
+*.Xil/
+*.vscode/
+*.idea/
+
+# =========================
+# IP Integrator generated stuff
+# =========================
+ip_user_files/
+*.srcs/sources_1/bd/*/ip/*
+*.gen/
+*.hw_emu/
+
+# =========================
+# Simulator files
+# =========================
+xsim.dir/
+*.wdb
+*.vcd
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
